@@ -1,0 +1,29 @@
+.pixel{
+  border:1px solid black;
+  display:flex;
+  flex:auto;
+  width:auto;
+  height:auto;
+}
+.line{
+  display:flex;
+  flex:auto;
+  flex-direction:row;
+  justify-content: space-evenly;
+  border:1px solid black;
+}
+#container{
+  display:flex;
+  flex:none;
+  height : 500px;
+  width:500px;
+  flex-direction:column;
+}
+body{
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  flex-direction: column;
+  gap:30px;;
+  flex:auto;
+}
